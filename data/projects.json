@@ -338,7 +338,7 @@
   "region": "Region 07",
   "assignee": "Leeland Weiss",
   "budget": 8500,
-  "cost": 0,
+  "cost": 5444.42,
   "type": "Racking Inspection",
   "name": "050 SC San Antonio - Racking Inspection",
   "start": "2027-01-04",
@@ -566,12 +566,12 @@
   "region": "Region 05",
   "assignee": "Leeland Weiss",
   "budget": 9865,
-  "cost": 30924.72,
+  "cost": 35448.4,
   "type": "Doors",
   "name": "950 Rio Truss - Freight Door Replacement",
   "start": "2026-02-02",
   "effortDays": 270,
-  "pct": 37,
+  "pct": 100,
   "carryover": false
  },
  {
