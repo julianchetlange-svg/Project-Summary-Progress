@@ -21,12 +21,12 @@
   "region": "Headquarters",
   "assignee": "Steven McCormick",
   "budget": 73610,
-  "cost": 7012.33,
+  "cost": 63960.35,
   "type": "Racking",
   "name": "730 - Racking Order 2026",
   "start": "2026-07-01",
   "effortDays": 120,
-  "pct": 50,
+  "pct": 100,
   "carryover": false
  },
  {
@@ -36,12 +36,12 @@
   "region": "Headquarters",
   "assignee": "Greg Wallace",
   "budget": 140000,
-  "cost": 101509.8,
+  "cost": 113784.49,
   "type": "Sitework",
   "name": "730 Store Development - Parking Lot Striping",
   "start": "2026-03-15",
   "effortDays": 280,
-  "pct": 92,
+  "pct": 96,
   "carryover": false
  },
  {
@@ -81,7 +81,7 @@
   "region": "Region 07",
   "assignee": "Jeff Schaefer",
   "budget": 11000000,
-  "cost": 3119969.82,
+  "cost": 4955240.35,
   "type": "New Facility",
   "name": "122 Canyon Lake - New Store",
   "start": "2026-01-12",
@@ -117,7 +117,7 @@
   "name": "047 Waco - Replace RTU Heat Exchangers",
   "start": "2026-11-24",
   "effortDays": 2,
-  "pct": 0,
+  "pct": 50,
   "carryover": false
  },
  {
@@ -323,12 +323,12 @@
   "region": "Region 07",
   "assignee": "Leeland Weiss",
   "budget": 2000,
-  "cost": 0,
+  "cost": 460.96,
   "type": "Internal Team Maintenance",
   "name": "050 SC San Antonio - Store Maintenance and Repair",
   "start": "2027-01-07",
   "effortDays": 30,
-  "pct": 0,
+  "pct": 25,
   "carryover": false
  },
  {
@@ -338,12 +338,12 @@
   "region": "Region 07",
   "assignee": "Leeland Weiss",
   "budget": 8500,
-  "cost": 5444.42,
+  "cost": 15972.13,
   "type": "Racking Inspection",
   "name": "050 SC San Antonio - Racking Inspection",
   "start": "2027-01-04",
   "effortDays": 60,
-  "pct": 0,
+  "pct": 50,
   "carryover": false
  },
  {
